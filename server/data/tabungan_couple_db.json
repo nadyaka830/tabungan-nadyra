@@ -1,0 +1,190 @@
+{
+  "users": [
+    {
+      "id": "usr-nadyaka-001",
+      "username": "nadyaka",
+      "name": "Nadyaka",
+      "avatar_color": "bg-blue-500 text-white",
+      "avatar_initial": "N",
+      "password_hash": "$2b$10$i4OvbcpcvnGaF3Zr1hXX3eW4z5pNnq6tPmBmhQzoupONbyuBiZ2OS",
+      "created_at": "2026-08-30T17:57:37.603Z",
+      "updated_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "usr-ara-002",
+      "username": "ara",
+      "name": "Ara",
+      "avatar_color": "bg-rose-500 text-white",
+      "avatar_initial": "A",
+      "password_hash": "$2b$10$i4OvbcpcvnGaF3Zr1hXX3eoNw9WZ0tucVQZu0/kbxu6R9AfKG.Nfa",
+      "created_at": "2026-08-30T17:57:37.603Z",
+      "updated_at": "2026-08-30T17:57:37.603Z"
+    }
+  ],
+  "transaction_categories": [
+    {
+      "id": "cat-tabungan-rutin",
+      "name": "Tabungan Rutin",
+      "type": "SAVING",
+      "icon": "PiggyBank",
+      "color": "#10B981",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "cat-liburan",
+      "name": "Liburan",
+      "type": "BOTH",
+      "icon": "Palmtree",
+      "color": "#3B82F6",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "cat-makanan",
+      "name": "Makanan",
+      "type": "EXPENSE",
+      "icon": "Utensils",
+      "color": "#F43F5E",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "cat-transportasi",
+      "name": "Transportasi",
+      "type": "EXPENSE",
+      "icon": "Car",
+      "color": "#8B5CF6",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "cat-belanja",
+      "name": "Belanja",
+      "type": "EXPENSE",
+      "icon": "ShoppingBag",
+      "color": "#EC4899",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "cat-hadiah",
+      "name": "Hadiah",
+      "type": "EXPENSE",
+      "icon": "Gift",
+      "color": "#F59E0B",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "cat-emergency",
+      "name": "Emergency",
+      "type": "BOTH",
+      "icon": "ShieldAlert",
+      "color": "#EF4444",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    },
+    {
+      "id": "cat-lainnya",
+      "name": "Lainnya",
+      "type": "BOTH",
+      "icon": "Tag",
+      "color": "#6B7280",
+      "created_at": "2026-08-30T17:57:37.603Z"
+    }
+  ],
+  "goals": [],
+  "transactions": [],
+  "saving_plans": [
+    {
+      "id": "plan-nadyaka-001",
+      "user_id": "usr-nadyaka-001",
+      "goal_id": null,
+      "frequency": "WEEKLY",
+      "target_rate": 0,
+      "created_at": "2026-08-30T18:04:13.121Z",
+      "updated_at": "2026-08-30T18:04:13.121Z"
+    },
+    {
+      "id": "plan-ara-002",
+      "user_id": "usr-ara-002",
+      "goal_id": null,
+      "frequency": "WEEKLY",
+      "target_rate": 0,
+      "created_at": "2026-08-30T18:04:13.121Z",
+      "updated_at": "2026-08-30T18:04:13.121Z"
+    }
+  ],
+  "notes": [],
+  "milestones": [],
+  "achievements": [
+    {
+      "id": "ach-first-saving",
+      "code": "FIRST_SAVING",
+      "title": "First Step Together",
+      "description": "Menyimpan tabungan pertama kali bersama ❤️",
+      "badge_icon": "Sprout",
+      "criteria_type": "FIRST_SAVING",
+      "criteria_value": 1
+    },
+    {
+      "id": "ach-first-million",
+      "code": "FIRST_MILLION",
+      "title": "First Million Reach",
+      "description": "Total tabungan bersama berhasil menembus Rp1.000.000! 💰",
+      "badge_icon": "Award",
+      "criteria_type": "FIRST_MILLION",
+      "criteria_value": 1000000
+    },
+    {
+      "id": "ach-halfway-there",
+      "code": "HALFWAY_THERE",
+      "title": "Halfway There!",
+      "description": "Berhasil mencapai 50% dari target tabungan aktif 🎯",
+      "badge_icon": "Sparkles",
+      "criteria_type": "HALFWAY_THERE",
+      "criteria_value": 50
+    },
+    {
+      "id": "ach-consistent-saving",
+      "code": "CONSISTENT_SAVING",
+      "title": "Consistent Savers",
+      "description": "Telah mencatatkan lebih dari 5 transaksi tabungan bersama ✨",
+      "badge_icon": "Flame",
+      "criteria_type": "CONSISTENT_SAVING",
+      "criteria_value": 5
+    },
+    {
+      "id": "ach-goal-completed",
+      "code": "GOAL_COMPLETED",
+      "title": "Dream Accomplished",
+      "description": "Target tabungan impian berhasil terkumpul 100% 🏆",
+      "badge_icon": "Trophy",
+      "criteria_type": "GOAL_COMPLETED",
+      "criteria_value": 100
+    }
+  ],
+  "user_achievements": [],
+  "discord_webhooks": [
+    {
+      "id": "5f227a3c-8b05-4dfd-88c4-2fbb923741ac",
+      "name": "Tabungan Nadyaka & Ara ❤️",
+      "encrypted_url": "3e69928a1829949d12df92f7c66f5efe3e2605c47e42bf2a11f83fac43d7f9bf3923fe585df145622cffb5efd6795e5b7b09332691a2d1be850816e662a9d73fac0021e52e949f9c0f3e0080f7e87929493ecac158bb94e821b4d60b590720ded517f76f02dd43fb608bb5e788e207556e0adf0d13aaca0dce",
+      "iv": "8b59b6566ebf98b7d294a9a4",
+      "auth_tag": "ac72435134fbc8fb8acaceb9f7489b8d",
+      "is_active": 1,
+      "created_by": "usr-nadyaka-001",
+      "created_at": "2026-08-30T18:01:00.870Z",
+      "updated_at": "2026-08-30T18:01:00.870Z"
+    }
+  ],
+  "notification_logs": [],
+  "audit_logs": [
+    {
+      "id": "82cf2ad7-b35a-4b5d-8444-d57d51bfaef4",
+      "user_id": "usr-nadyaka-001",
+      "user_name": "Nadyaka",
+      "action": "LOGIN",
+      "entity_type": "USER",
+      "entity_id": "usr-nadyaka-001",
+      "details": "{\"username\":\"nadyaka\"}",
+      "ip_address": "127.0.0.1",
+      "created_at": "2026-08-30T18:04:42.506Z"
+    }
+  ],
+  "app_settings": []
+}

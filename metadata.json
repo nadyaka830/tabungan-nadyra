@@ -1,0 +1,6 @@
+{
+  "name": "Tabungan Nadyaka & Ara ❤️",
+  "description": "Aplikasi personal pengelola tabungan bersama Nadyaka & Ara dengan tracking target, saving plan, analitik, dan notifikasi Discord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
